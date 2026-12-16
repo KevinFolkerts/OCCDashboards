@@ -2,14 +2,9 @@
 
 Data dashboards for Orange County Council, Scouting America.
 
-The first page is the Membership dashboard, built to match the Long Beach Area Council Membership dashboard.
+These pages are built by the council dashboard system and published here. Each page is a single file that opens with no server. The pages ask search engines not to list them.
 
-## Layout
+- `index.html` the front page
+- `membership.html` the Membership dashboard
 
-- `site/` the pages themselves, plain HTML that opens with no server
-- `tools/` the programs that turn export files into the data the pages read
-- `data/raw/` export files as downloaded (kept out of the repository, since they can hold personal information)
-
-## Status
-
-Repository set up on December 16, 2026. The Membership page is not built yet.
+Nothing here is edited by hand: a change is made in the system and published again.
