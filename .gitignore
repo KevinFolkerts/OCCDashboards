@@ -1,0 +1,10 @@
+# Raw exports can hold names and other personal information. They never go in the repository.
+data/raw/
+_inbox/
+*.xlsx
+.env
+.env.*
+__pycache__/
+*.pyc
+.vscode/
+Thumbs.db
